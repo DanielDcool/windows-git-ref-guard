@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "windows-git-ref-guard"
+version = "0.1.0"
+description = "Skip Windows-incompatible remote Git branch refs using local negative fetch refspecs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "DanielDcool" }]
+keywords = ["git", "windows", "sourcetree", "fetch", "refspec"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Version Control :: Git",
+]
+
+[project.scripts]
+windows-git-ref-guard = "windows_git_ref_guard.cli:main"
+
